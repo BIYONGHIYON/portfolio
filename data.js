@@ -54,7 +54,7 @@ window.PORTFOLIO = {
       role: "개인 프로젝트",
       summary: "등반 시작부터 완등 순간까지 자동으로 찾아주는 실내 클라이밍 촬영 앱입니다. 긴 영상을 다시 돌려보며 장면을 찾는 대신, 기기 안에서 움직임과 자세를 분석해 필요한 구간만 골라 줍니다.",
       highlights: [
-        "App Store · Google Play 출시 (v3.0), 사용자 피드백으로 계속 업데이트",
+        "App Store · Google Play 출시 (v3.1), 사용자 피드백으로 계속 업데이트",
         "기기 내 자세 추정과 MobileSAM으로 매트 경계 자동 탐지",
         "한 번의 촬영에서 여러 등반 시도를 자동으로 구분",
         "영상을 서버로 보내지 않는 온디바이스 분석",
@@ -66,7 +66,7 @@ window.PORTFOLIO = {
         { value: "약 40%", label: "월간 사용자 중 매주 사용" }
       ],
       metricsNote: "클라이밍을 하는 사람만을 위한 앱이라 사용자 층이 좁고, 클라이머 대부분이 한 달에 2~3회 정도 클라이밍장에 가기 때문에 매일 쓰이는 앱이 아닙니다. 그래서 매일 사용(DAU) 대신 주간 재사용을 지표로 봤습니다. 월간 사용자 1명이 한 달에 약 2주 꼴로 앱을 열어, 운동하러 간 날 상당수를 TopOut으로 촬영합니다. 주간 사용 비율은 iOS 기준(사용 데이터 공유에 동의한 기기)입니다.",
-      tags: ["Swift", "Kotlin", "Jetpack Compose", "Apple Vision", "MoveNet", "MobileSAM"],
+      tags: ["Swift", "Kotlin", "Jetpack Compose", "Apple Vision", "RTMPose", "MobileSAM"],
       links: [
         { label: "소개 페이지", url: "https://topout-portfolio.vercel.app/", primary: true },
         { label: "GitHub", url: "https://github.com/BIYONGHIYON/TopOut-app" },
